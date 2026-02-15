@@ -1,0 +1,13 @@
+services:
+  openclaw-watch:
+    build: ../server
+    container_name: openclaw-watch
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8888}:8888"
+    environment:
+      - WATCH_API_TOKEN=${WATCH_API_TOKEN}
+      - WATCH_DB=${WATCH_DB:-/data/watch.db}
+      - PORT=8888
+    volumes:
+      - ./data:/data

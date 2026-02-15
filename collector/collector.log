@@ -1,0 +1,2099 @@
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 180, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 152, in main
+    oc = parse_openclaw_status(status)
+TypeError: parse_openclaw_status() missing 1 required positional argument: 'oc_bin'
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+
+{"ok":true}
+{"ok":true}
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 213, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 207, in main
+    api_post_json(API_URL, payload)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 168, in api_post_json
+    with urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 523, in open
+    response = meth(req, response)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 632, in http_response
+    response = self.parent.error(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 561, in error
+    return self._call_chain(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 641, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: UNAUTHORIZED
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 213, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 207, in main
+    api_post_json(API_URL, payload)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 168, in api_post_json
+    with urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 523, in open
+    response = meth(req, response)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 632, in http_response
+    response = self.parent.error(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 561, in error
+    return self._call_chain(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 641, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: UNAUTHORIZED
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 213, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 207, in main
+    api_post_json(API_URL, payload)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 168, in api_post_json
+    with urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 523, in open
+    response = meth(req, response)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 632, in http_response
+    response = self.parent.error(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 561, in error
+    return self._call_chain(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 641, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: UNAUTHORIZED
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 213, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 207, in main
+    api_post_json(API_URL, payload)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 168, in api_post_json
+    with urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 523, in open
+    response = meth(req, response)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 632, in http_response
+    response = self.parent.error(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 561, in error
+    return self._call_chain(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 641, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: UNAUTHORIZED
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 213, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 207, in main
+    api_post_json(API_URL, payload)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 168, in api_post_json
+    with urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 523, in open
+    response = meth(req, response)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 632, in http_response
+    response = self.parent.error(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 561, in error
+    return self._call_chain(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 641, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: UNAUTHORIZED
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 213, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 207, in main
+    api_post_json(API_URL, payload)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 168, in api_post_json
+    with urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 523, in open
+    response = meth(req, response)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 632, in http_response
+    response = self.parent.error(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 561, in error
+    return self._call_chain(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 641, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: UNAUTHORIZED
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 213, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 207, in main
+    api_post_json(API_URL, payload)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 168, in api_post_json
+    with urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 523, in open
+    response = meth(req, response)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 632, in http_response
+    response = self.parent.error(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 561, in error
+    return self._call_chain(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 641, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: UNAUTHORIZED
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 213, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 207, in main
+    api_post_json(API_URL, payload)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 168, in api_post_json
+    with urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 523, in open
+    response = meth(req, response)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 632, in http_response
+    response = self.parent.error(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 561, in error
+    return self._call_chain(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 641, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: UNAUTHORIZED
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 213, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 207, in main
+    api_post_json(API_URL, payload)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 168, in api_post_json
+    with urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 523, in open
+    response = meth(req, response)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 632, in http_response
+    response = self.parent.error(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 561, in error
+    return self._call_chain(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 641, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: UNAUTHORIZED
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1346, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1257, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1303, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1252, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 1012, in _send_output
+    self.send(msg)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 952, in send
+    self.connect()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/client.py", line 923, in connect
+    self.sock = self._create_connection(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 843, in create_connection
+    raise err
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socket.py", line 831, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 61] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 213, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 207, in main
+    api_post_json(API_URL, payload)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 168, in api_post_json
+    with urlopen(req, timeout=timeout) as r:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 517, in open
+    response = self._open(req, data)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 534, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1375, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 1349, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 61] Connection refused>
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 239, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 224, in main
+    oc = parse_openclaw_status(status, status_json, oc_bin)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 73, in parse_openclaw_status
+    if (ch.get("channel") or "").lower() == "telegram":
+AttributeError: 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 239, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 224, in main
+    oc = parse_openclaw_status(status, status_json, oc_bin)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 73, in parse_openclaw_status
+    if (ch.get("channel") or "").lower() == "telegram":
+AttributeError: 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 239, in <module>
+    main()
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 224, in main
+    oc = parse_openclaw_status(status, status_json, oc_bin)
+  File "/Users/sam/clawd/openclaw-watch/collector/collector.py", line 73, in parse_openclaw_status
+    if (ch.get("channel") or "").lower() == "telegram":
+AttributeError: 'str' object has no attribute 'get'
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
+{"ok":true}
